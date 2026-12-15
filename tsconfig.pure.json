@@ -1,0 +1,9 @@
+{
+  // For packages/format and packages/core: no DOM lib, no chrome types.
+  // Using `document`, `window` or `chrome` in those packages fails typecheck. See CLAUDE.md hard rule 1.
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2023"],
+    "types": []
+  }
+}

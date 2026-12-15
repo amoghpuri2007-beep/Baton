@@ -1,0 +1,9 @@
+{
+  // Build scripts run in Node, so they get Node types. The library code in src/ does not.
+  "extends": "../../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2023"],
+    "types": ["node"]
+  },
+  "include": ["."]
+}
